@@ -43,7 +43,7 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {"Lead" : "public/js/lead.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -132,13 +132,20 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
+doc_events = {
 # 	"*": {
 # 		"on_update": "method",
 # 		"on_cancel": "method",
 # 		"on_trash": "method"
 # 	}
-# }
+
+	"Lead": {
+        "after_insert": "er_sales.public.python.lead.after_insert"
+    },
+    "Site Visit Form": {
+        "before_save": "er_sales.public.python.site_visit_form.before_save"
+    },
+}
 
 # Scheduled Tasks
 # ---------------
@@ -187,6 +194,12 @@ app_license = "mit"
 # override_doctype_dashboards = {
 # 	"Task": "er_sales.task.get_dashboard_data"
 # }
+
+# Override DocType Classes
+# ------------------------------
+override_doctype_class = {
+	"Lead": "er_sales.public.python.lead.LeadOverride"
+}
 
 # exempt linked doctypes from being automatically cancelled
 #

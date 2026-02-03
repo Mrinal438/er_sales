@@ -1,0 +1,48 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-01 10:35:55.366102",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "floor_designation",
+  "floor_height",
+  "below_lintel_height"
+ ],
+ "fields": [
+  {
+   "fieldname": "floor_designation",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Floor Designation"
+  },
+  {
+   "fieldname": "floor_height",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Floor Height"
+  },
+  {
+   "fieldname": "below_lintel_height",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Below Lintel Height"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-02-01 10:39:19.897880",
+ "modified_by": "Administrator",
+ "module": "Er Sales",
+ "name": "Floor to Floor Height",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
