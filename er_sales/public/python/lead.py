@@ -7,15 +7,6 @@ class LeadOverride(Lead):
 	def set_geolocation(self):
 		"""Set geolocation address from latitude and longitude coordinates"""
 		
-		# if not allow_geolocation:
-		# 	print(" RETURNING: allow_geolocation_tracking is False \n\n")
-		# 	return
-
-		# if not (self.custom_latitude and self.custom_longitude):
-		# 	print(" RETURNING: custom_latitude or custom_longitude is empty \n\n")
-		# 	return
-
-		print(" SETTING custom_geolocation \n\n")
 		self.custom_geolocation = frappe.json.dumps(
 			{
 				"type": "FeatureCollection",
@@ -32,9 +23,6 @@ class LeadOverride(Lead):
 
 
 def after_insert(self, method):
-    print("\n\n after_insert \n\n")
-    # if not self.custom_address_line_1:
-    #     return
     
     address = frappe.get_doc({
 		'doctype': 'Address',
