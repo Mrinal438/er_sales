@@ -1,0 +1,505 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "SVF - .#####",
+ "creation": "2026-02-06 14:48:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_plan_of_machine_room",
+  "machine_room_width",
+  "machine_room_height",
+  "machine_room_ready",
+  "column_break_1",
+  "machine_room_depth",
+  "created_on",
+  "section_break_cimf",
+  "car_doors",
+  "column_break_axtr",
+  "landing_doors",
+  "section_break_shaft_details_contract",
+  "shaft_width_contract",
+  "shaft_depth_contract",
+  "pit_depth_contract",
+  "car_travel_contract",
+  "over_head_contract",
+  "floor_designation_contract",
+  "column_break_3",
+  "shaft_width_site",
+  "shaft_depth_site",
+  "pit_depth_site",
+  "car_travel_site",
+  "over_head_site",
+  "floor_designation_site",
+  "floor_detail_section",
+  "floor_detail",
+  "shaft_width_depth_based_on_floor_section",
+  "shaft_detail",
+  "section_break_olpd",
+  "opening",
+  "fab_number",
+  "column_break_yqyj",
+  "speed",
+  "capacity",
+  "pit_wall_details_section",
+  "pit_walls",
+  "column_break_ovrq",
+  "pit_wall_remarks",
+  "details_of_lift_shaft_machine_room_section",
+  "lift_shaft",
+  "machine_room",
+  "door_opening_provided_section",
+  "yes_dop",
+  "column_break_avlp",
+  "no_dop",
+  "door_opening_size_section",
+  "width_dos",
+  "column_break_zziz",
+  "height_dos",
+  "column_break_ewnj",
+  "remark_dos",
+  "window_opening_provided_section",
+  "yes_wop",
+  "column_break_sbxb",
+  "no_wop",
+  "window_opening_size_section",
+  "width_wos",
+  "qty",
+  "column_break_uloh",
+  "height_wos",
+  "remark_wos",
+  "size_are_taken_from_section",
+  "site_engineer",
+  "architecture_design",
+  "column_break_jgpb",
+  "remark_stf",
+  "site_ready_upto_section",
+  "date",
+  "column_break_hzuz",
+  "complete_floor_number",
+  "section_break_ixoa",
+  "accessories",
+  "special_comments",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_plan_of_machine_room",
+   "fieldtype": "Section Break",
+   "label": "PLAN OF THE MACHINE ROOM"
+  },
+  {
+   "description": "ENTRANCE SIDE",
+   "fieldname": "machine_room_width",
+   "fieldtype": "Data",
+   "label": "Machine Room Width"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "machine_room_depth",
+   "fieldtype": "Data",
+   "label": "Machine Room Depth"
+  },
+  {
+   "fieldname": "machine_room_height",
+   "fieldtype": "Data",
+   "label": "Machine Room Height"
+  },
+  {
+   "fieldname": "machine_room_ready",
+   "fieldtype": "Select",
+   "label": "Machine Room Ready",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "car_doors",
+   "fieldtype": "Select",
+   "label": "Car Doors",
+   "options": "\nM.S. COLLAPSIBLE\nMANUAL TELESCOPIC (M.S./S.S.)\nMANUAL TELE. (M.S./S.S.)\nCENTER OPEN. AUTO (M.S./S.S.)\nAUTO TELE. (M.S./S.S.)"
+  },
+  {
+   "fieldname": "landing_doors",
+   "fieldtype": "Select",
+   "label": "Landing Doors",
+   "options": "\nM.S. COLLAPSIBLE\nM.S. SWING\nWOODEN SWING\nMANUAL TELESCOPIC\nAUTO CENTER BI-PARTING (M.S./S.S.)\nAUTO TELE. (M.S./S.S.)"
+  },
+  {
+   "fieldname": "section_break_shaft_details_contract",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "As per Contract Form (MM)",
+   "fieldname": "shaft_width_contract",
+   "fieldtype": "Data",
+   "label": "Shaft Width"
+  },
+  {
+   "description": "As per Contract Form (MM)",
+   "fieldname": "shaft_depth_contract",
+   "fieldtype": "Data",
+   "label": "Shaft Depth"
+  },
+  {
+   "description": "As per Contract Form (MM)",
+   "fieldname": "pit_depth_contract",
+   "fieldtype": "Data",
+   "label": "Pit Depth"
+  },
+  {
+   "description": "As per Contract Form (MM)",
+   "fieldname": "car_travel_contract",
+   "fieldtype": "Data",
+   "label": "Car Travel"
+  },
+  {
+   "description": "As per Contract Form (MM)",
+   "fieldname": "over_head_contract",
+   "fieldtype": "Data",
+   "label": "Over Head"
+  },
+  {
+   "description": "As per Contract Form (MM)",
+   "fieldname": "floor_designation_contract",
+   "fieldtype": "Data",
+   "label": "Floor Designation"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "As per Site Visit (MM)",
+   "fieldname": "shaft_width_site",
+   "fieldtype": "Data",
+   "label": "Shaft Width"
+  },
+  {
+   "description": "As per Site Visit (MM)",
+   "fieldname": "shaft_depth_site",
+   "fieldtype": "Data",
+   "label": "Shaft Depth"
+  },
+  {
+   "description": "As per Site Visit (MM)",
+   "fieldname": "pit_depth_site",
+   "fieldtype": "Data",
+   "label": "Pit Depth"
+  },
+  {
+   "description": "As per Site Visit (MM)",
+   "fieldname": "car_travel_site",
+   "fieldtype": "Data",
+   "label": "Car Travel"
+  },
+  {
+   "description": "As per Site Visit (MM)",
+   "fieldname": "over_head_site",
+   "fieldtype": "Data",
+   "label": "Over Head"
+  },
+  {
+   "description": "As per Site Visit (MM)",
+   "fieldname": "floor_designation_site",
+   "fieldtype": "Data",
+   "label": "Floor Designation"
+  },
+  {
+   "fieldname": "section_break_cimf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_axtr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "floor_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Floor Detail"
+  },
+  {
+   "fieldname": "floor_detail",
+   "fieldtype": "Table",
+   "label": "Floor Detail",
+   "options": "Floor Detail"
+  },
+  {
+   "fieldname": "shaft_width_depth_based_on_floor_section",
+   "fieldtype": "Section Break",
+   "label": "Shaft Width & Depth Based on Floor"
+  },
+  {
+   "fieldname": "shaft_detail",
+   "fieldtype": "Table",
+   "label": "Shaft Detail",
+   "options": "Shaft Detail"
+  },
+  {
+   "fieldname": "section_break_olpd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "opening",
+   "fieldtype": "Select",
+   "label": "Opening",
+   "options": "\nL.H.H\nR.H.H"
+  },
+  {
+   "fieldname": "fab_number",
+   "fieldtype": "Data",
+   "label": "FAB Number"
+  },
+  {
+   "fieldname": "speed",
+   "fieldtype": "Data",
+   "label": "Speed"
+  },
+  {
+   "description": "Persons",
+   "fieldname": "capacity",
+   "fieldtype": "Data",
+   "label": "Capacity"
+  },
+  {
+   "fieldname": "column_break_yqyj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pit_wall_details_section",
+   "fieldtype": "Section Break",
+   "label": "Pit Wall Details"
+  },
+  {
+   "fieldname": "pit_walls",
+   "fieldtype": "Select",
+   "label": "Pit Walls",
+   "options": "\nR.C.C\nB.B.M"
+  },
+  {
+   "fieldname": "column_break_ovrq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pit_wall_remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "details_of_lift_shaft_machine_room_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Lift Shaft & Machine Room"
+  },
+  {
+   "fieldname": "lift_shaft",
+   "fieldtype": "Table",
+   "label": "Lift Shaft",
+   "options": "Lift Shaft"
+  },
+  {
+   "fieldname": "machine_room",
+   "fieldtype": "Table",
+   "label": "Machine Room",
+   "options": "Machine Room"
+  },
+  {
+   "fieldname": "door_opening_size_section",
+   "fieldtype": "Section Break",
+   "label": "Door Opening Size"
+  },
+  {
+   "description": "Door Opening Size Width",
+   "fieldname": "width_dos",
+   "fieldtype": "Data",
+   "label": "Width"
+  },
+  {
+   "description": "Door Opening Size Height",
+   "fieldname": "height_dos",
+   "fieldtype": "Data",
+   "label": "Height"
+  },
+  {
+   "fieldname": "remark_dos",
+   "fieldtype": "Small Text",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "door_opening_provided_section",
+   "fieldtype": "Section Break",
+   "label": "Door Opening Provided"
+  },
+  {
+   "default": "0",
+   "fieldname": "yes_dop",
+   "fieldtype": "Check",
+   "label": "Yes"
+  },
+  {
+   "fieldname": "column_break_avlp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "no_dop",
+   "fieldtype": "Check",
+   "label": "No"
+  },
+  {
+   "fieldname": "window_opening_size_section",
+   "fieldtype": "Section Break",
+   "label": "Window Opening Size"
+  },
+  {
+   "fieldname": "width_wos",
+   "fieldtype": "Data",
+   "label": "Width"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "label": "Qty"
+  },
+  {
+   "fieldname": "column_break_uloh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "height_wos",
+   "fieldtype": "Data",
+   "label": "Height"
+  },
+  {
+   "fieldname": "remark_wos",
+   "fieldtype": "Small Text",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "window_opening_provided_section",
+   "fieldtype": "Section Break",
+   "label": "Window Opening Provided"
+  },
+  {
+   "default": "0",
+   "fieldname": "yes_wop",
+   "fieldtype": "Check",
+   "label": "Yes"
+  },
+  {
+   "fieldname": "column_break_sbxb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "no_wop",
+   "fieldtype": "Check",
+   "label": "No"
+  },
+  {
+   "fieldname": "size_are_taken_from_section",
+   "fieldtype": "Section Break",
+   "label": "Size are Taken From "
+  },
+  {
+   "default": "0",
+   "fieldname": "site_engineer",
+   "fieldtype": "Check",
+   "label": "Site Engineer"
+  },
+  {
+   "default": "0",
+   "fieldname": "architecture_design",
+   "fieldtype": "Check",
+   "label": "Architecture Design"
+  },
+  {
+   "fieldname": "column_break_jgpb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remark_stf",
+   "fieldtype": "Small Text",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "site_ready_upto_section",
+   "fieldtype": "Section Break",
+   "label": "Site Ready Upto"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "column_break_hzuz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "complete_floor_number",
+   "fieldtype": "Int",
+   "label": "Complete Floor Number"
+  },
+  {
+   "fieldname": "section_break_ixoa",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "accessories",
+   "fieldtype": "Small Text",
+   "label": "Accessories"
+  },
+  {
+   "fieldname": "special_comments",
+   "fieldtype": "Small Text",
+   "label": "Special Comments"
+  },
+  {
+   "fieldname": "column_break_zziz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ewnj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "created_on",
+   "fieldtype": "Date",
+   "label": "Created On ",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-07 13:48:16.480378",
+ "modified_by": "Administrator",
+ "module": "Er Sales",
+ "name": "Site Visit Form",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

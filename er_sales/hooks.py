@@ -141,10 +141,7 @@ doc_events = {
 
 	"Lead": {
         "after_insert": "er_sales.public.python.lead.after_insert"
-    },
-    "Site Visit Form": {
-        "before_save": "er_sales.public.python.site_visit_form.before_save"
-    },
+    }
 }
 
 # Scheduled Tasks
@@ -265,6 +262,5 @@ override_doctype_class = {
 
 fixtures = [
     {"dt": "Custom Field", "filters": [["module", "in", ("ER Sales")]]},
-
-    # { "dt": "Property Setter", "filters": [["module", "in", ("ER Sales")]],}
+    {"dt": "Property Setter", "filters": [["module", "in", ("ER Sales")]]}
 ]
